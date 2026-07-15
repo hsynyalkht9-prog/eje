@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منصة الطالب</title>
+    <style>
+        /* إعدادات لتصفير المسافات الافتراضية وضمان التوافقية مع الموبايل واللابتوب */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background: linear-gradient(135deg, rgb(255, 255, 255), rgb(255, 243, 230));
+            padding: clamp(10px, 3vw, 30px);
+            font-family: sans-serif;
+            direction: rtl;
+            border: 3px solid;
+            border-color: #2c3880;
+
+
+            /* ترتيب العناصر من اليمين لليسار للغة العربية */
+        }
+
+        /* 1. تنسيق قسم الترحيب العلوي والإحصائيات */
+        .card1 {
+            background: rgb(255, 255, 255);
+            height: auto;
+            padding: 20px;
+            border-radius: 10px;
+            border: 1px solid rgb(35, 110, 94);
+            box-shadow: 1px 3px 5px rgb(0, 0, 0);
+            color: rgb(0, 0, 0);
+            position: relative;
+            margin-bottom: 40px;
+            transition: 0.4s;
+        }
+
+        .card1:hover {
+            transform: scale(1.05);
+        }
+
+        .card2 {
+            background: rgb(255, 255, 255);
+            width: fit-content;
+            padding: 5px 15px;
+            border-radius: 3px;
+            text-align: center;
+            margin-top: 0;
+            font-size: clamp(14px, 2vw, 24px);
+            transition: 0.4s;
+        }
+
+        .card2:hover {
+            transform: scale(1.05);
+        }
+
+
+        .card3 {
+            color: rgb(0, 0, 0);
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        /* عنوان منصة الطالب عليمين فوق */
+        .card4 {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            color: rgb(0, 0, 0);
+            font-weight: bold;
+            font-size: clamp(20px, 4vw, 50px);
+            margin: 0;
+        }
+
+        .qw1 {
+            background: rgb(255, 255, 255);
+            padding: 15px;
+            border-radius: 3px;
+            border: 1px solid rgb(25, 22, 51);
+            box-shadow: 1px 3px 5px rgb(0, 0, 0);
+            margin-top: 30px;
+        }
+
+        /* توزيع كروت الإحصائيات الأربعة فوق بشكل متوافق */
+        .qw3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .qw2 {
+            background: rgb(25, 28, 221);
+            padding: 15px;
+            text-align: center;
+            border-radius: 10px;
+            color: rgb(255, 255, 255);
+            box-shadow: 1px 3px 4px #000000;
+            transition: 0.4s;
+        }
+
+        .qw2:hover {
+            transform: scale(1.05);
+        }
+
+
+        /* 2. قسم المواد الدراسية */
+        .card5 {
+            width: 100%;
+            margin-bottom: 40px;
+        }
+
+        .qwww2 {
+            text-align: right;
+            color: rgb(0, 0, 0);
+            font-size: clamp(24px, 4vw, 36px);
+            margin-bottom: 20px;
+        }
+
+        /* حاوية كروت المواد الرئيسية */
+        .bb1 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 25px;
+            justify-content: center;
+        }
+
+        /* التنسيق الموحد لكروت المواد الخاصة بك */
+        .bb2,
+        .bb3,
+        .bb4,
+        .bb5,
+        .bb6,
+        .bb7,
+        .bb8,
+        .bb9 {
+            width: 100%;
+            padding: 20px;
+            height: 320px;
+            text-align: center;
+            border-radius: 10px;
+            color: rgb(0, 0, 0);
+            box-shadow: 1px 3px 4px #309194;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+            transition: all 0.2s ease;
+        }
+
+
+
+        /* ألوان خلفيات الكروت بالتتابع كما أرسلتها */
+        .bb2 {
+            background: linear-gradient(135deg, #1248db, rgb(23, 200, 212));
+        }
+
+        .bb2:hover {
+            transform: translateY(-8px);
+        }
+
+
+        .bb3 {
+            background: linear-gradient(135deg, #1248db, rgb(23, 200, 212));
+        }
+
+        .bb3:hover {
+            transform: translateY(-8px);
+        }
+
+
+
+        .bb4 {
+            background: linear-gradient(135deg, #1248db, rgb(23, 200, 212));
+        }
+
+        .bb4:hover {
+            transform: translateY(-8px);
+        }
+
+
+
+        .bb5 {
+            background: linear-gradient(135deg, #1248db, rgb(23, 200, 212));
+        }
+
+        .bb5:hover {
+            transform: translateY(-8px);
+        }
+
+
+
+        .bb6 {
+            background: linear-gradient(135deg, #1248db, rgb(23, 200, 212));
+        }
+
+        .bb6:hover {
+            transform: translateY(-8px);
+        }
+
+
+
+        .bb7 {
+            background: linear-gradient(135deg, #1248db, rgb(23, 200, 212));
+        }
+
+        .bb7:hover {
+            transform: translateY(-8px);
+        }
+
+
+        .bb8 {
+            background: linear-gradient(135deg, #1248db, rgb(23, 200, 212));
+        }
+
+        .bb8:hover {
+            transform: translateY(-8px);
+        }
+
+
+
+        .bb9 {
+            background: linear-gradient(135deg, #1248db, rgb(23, 200, 212));
+        }
+
+        .bb9:hover {
+            transform: translateY(-8px);
+        }
+
+
+
+        .i1 {
+            width: 100px;
+            height: 100px;
+            object-fit: contain;
+        }
+
+        .i2 {
+            font-size: clamp(24px, 3vw, 40px);
+            margin: 10px 0;
+        }
+
+        /* أزرار العرض داخل كروت المواد */
+        .oo1 {
+            border: none;
+            font-size: 24px;
+            background: linear-gradient(135deg, rgb(83, 44, 146), rgb(76, 17, 214));
+            color: white;
+            width: 60%;
+            height: 50px;
+            border-radius: 10px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            transition: 0.4s;
+        }
+
+        .oo1:hover {
+            transform: scale(1.05);
+        }
+
+
+        /* 3. واجهة شريط التقدم العائمة (المنبثقة فوق الموقع بالكامل) */
+        .progress-box-wrapper {
+            display: none;
+            /* مخفية افتراضياً وتظهر فقط عند الضغط */
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.6);
+            /* تعتيم وشفافية للموقع بالخلف */
+            z-index: 9999;
+            /* تضمن ظهورها فوق كل شيء */
+            align-items: center;
+            justify-content: center;
+        }
+
+        .hhq1 {
+            background: linear-gradient(135deg, #20215e, #1e07ec);
+            width: 90%;
+            max-width: 400px;
+            height: 150px;
+            border-radius: 15px;
+            box-shadow: 0px 5px 25px rgb(0, 0, 0);
+            padding: 25px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        @keyframes popUpAnim {
+            from {
+                transform: scale(0.8);
+                opacity: 0;
+            }
+
+            to {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+
+        .f12 {
+            background: linear-gradient(135deg, rgb(83, 44, 146), rgb(76, 17, 214));
+            color: rgb(255, 174, 0);
+            border-radius: 5px;
+            width: 100%;
+            text-align: center;
+            padding: 4px 8px;
+            font-weight: bold;
+            font-size: 18px;
+            margin-bottom: 15px;
+            border: 2px solid #000000;
+        }
+
+        .wwee2 {
+            background: #ffecece5;
+            width: 99%;
+            height: 14px;
+            border-radius: 10px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .qqq1 {
+            background: linear-gradient(135deg, #219e1d, #00ff22);
+            width: 0%;
+            height: 100%;
+            border-radius: 10px;
+            transition: width 0.1s linear;
+        }
+
+
+
+        /* 4. حاويات الأقسام السفلية (ملزمة وكتاب لكل مادة) */
+        .subject-content {
+            display: none;
+            /* مخفية وتظهر عند ضغط زر عرض المادة */
+            margin-top: 40px;
+            padding: 20px;
+            background: rgba(245, 245, 245, 0.5);
+            border-radius: 10px;
+            border: 1px dashed #309194;
+        }
+
+        .jjjjjjj1 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 40px;
+            justify-content: center;
+            margin-top: 20px;
+        }
+
+        /* تصميم كروت الملزمة والكتاب الزرقاء الخاصة بك */
+        .n1 {
+            background: rgb(0, 162, 255);
+            box-shadow: 1px 3px 4px #000000;
+            width: 100%;
+            height: 190px;
+            text-align: center;
+            border-radius: 10px;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+            color: white;
+
+            transition: all 0.3s ease;
+        }
+
+
+
+        .n1:hover {
+            transform: translateY(-8px);
+        }
+
+
+        .n1 h2 {
+            font-size: 28px;
+        }
+
+        /* أزرار التحميل "اضغط" */
+        .download-btn {
+            text-decoration: none;
+            font-size: 24px;
+            color: rgb(255, 0, 0);
+            background: #00f7ff;
+            border-radius: 10px;
+            padding: 8px 25px;
+            font-weight: bold;
+            display: inline-block;
+            cursor: pointer;
+            border: none;
+            width: 80%;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- قسم الترحيب والإحصائيات العلوية -->
+    <div class="card1">
+
+        <p class="card3">كل يوم هوه دراستك الافضل </p>
+
+        <h2 class="card4">منصه الطالب </h2>
+        <div class="qw1">
+            <div class="qw3">
+                <div class="qw2">
+                    <h3>هدفك قادم<img
+                            src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAYAAAAeP4ixAAAACXBIWXMAAAsTAAALEwEAmpwYAAADKElEQVR4nO2ZS0hUURjHf5kmZZZIkRW1UiLbBD0WJS2qRWKkVAQF1d4eiyDatOidUEEPaNOmXSVWRAVBpKKRBVkSgUZQoFmL7DVN0aKcOPANHGbuufdc72NmYP7wwQzfefx/95x77j3nQlGFrSbgA5CKOEaAxihBRmKASEkMF0Es1BgTzDCwgYAqB/YBT4EkkACeAK1AGfGpDNgD9ImHpPzeC0zxqjwfGHC5Uv1ATQwQNcALFx8qN89tJNIQg0AzUCnRAgzFeH+kLHz0m0Zmv1a5yiFfFTPMoIUPNfWy9EyS6gqYtDlGkGYLH+qeydJPSaohNGlGjCCVFj7UIpClhCRVITfFMb2GPDzMdAN5Jcm1Ho3c9mnqiFbXts4tDw/rpZxanLJ0TpLXPBq54MPQXWDaBEDOe3i4IeXOOCWXAOMSy10aOWhh5LChDVuQAy79rxCP/4DFpkLt0lAPMNlQZouFkWWGurYgLYb6ytNjm5mzAPguBU8YyiyyMPJQLkp7xupjC1Jr6PuU5L/JW4irNmlD12S4Kr99mJrlEyQJlHj42oiljkujv4BVDvnnEYL0OfS3UnvO6augp0q0+2UMqM/IX44Q5FJGX/XiQeWuG0bLVeqF7L40oLa3dVpuR4Qg27TyddrW+l6QbcRUoNMBZmGEIHMdIDrFSyBVAF0aTHpFeRcByJCUq9UgusRDKFJP50fS8Cd5EF2MAORsBkQvMJ2Qpa5Kt3Sg9u27fEwv29iunQl0hzkSTjA90tFL4E+IEOr5kV7We6KESKsaeBvBaKTjPTCbmNQQIUgDMWq1toq9DsG8OkgYld9ObxKRqFczcAzYGQLIVuCk9r83LpBR6Vg9aUtlXgc5LSmRtk4DH+Vmz4laA4DsJo9UDryZAMSAjGheaZ3sF2wh/srreV6qzQfIIfJYpcBNC4irwCTyXGXAFQPAuBw7+d4c5VLqQ80D4CvwGbgDrKHAVO2Sm0MBaQw4CiyVvUyFHKy1yXFTwSjlEQWjVBEkR1JHrB3at5WJREI+Vaij2JxBfAn4+q6HWqZVm7GrI0SIdLTnAiTIdDLFj1yAFEUE+g9lq6fKX8K4kAAAAABJRU5ErkJggg=="
+                            alt="trophy"><br>النجاح والتفوق
+                </div>
+                <div class="qw2">
+                    <h3>المهام المنجزه <img
+                            src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAYAAAAeP4ixAAAACXBIWXMAAAsTAAALEwEAmpwYAAADrUlEQVR4nO1aS08UQRD+Ai7eRA/iAxQ4igfBPwFnAQ1Gj5igKAg+Y2JMDIoJ8A80EkB8rKj/QcXHHZQEPRgUAqKJwgHQNZXUJJNKVe/M7Ay7Kl/SB7JfV/U33V3VXQ2wgcDIcPvrkdkQkicUA6gDcArAsEPIMHNquU/BoBzANQBzvkH7B279neE+vQCqkUdUA3gM4JcYXBghXiMbaQBV6ykgBaADwA9jUFGEeG2ZZ3dz0iJ2AHjtGMgCgEcA2hxC2piz4LDzEkBZUiL2A/hoOCZxRwGUhIhaJdzH+jAfANQkIeKb4uwzgOYYwu9htpURbTFOMTuNmaCNXhpjHtkKYMyYGVrSOWGzMfV9AIoSSIhFAPoVf+PGsg2MK4YIF/YAOOsQ0gmgIouNPsXv5VzyxLIwlnbMBA1uEMBqgPBLnLucTDUUKctsKWqekYZmAGwxuM1KMHAJ8Rr1aTJslioBgD5k6NmQGbvR4J4G8DuHhEh+2g3bTYK7BqAyjJCbymazwqYmYsIhZMIQY83MuOD2BBWxSTkAHjH2xHfBWwFwRpxqpZBi5qwoy6xC8dMieLNBT80HRcc5Pl9JDCki6hEc9YqYQYVHvucFj64LWdEuOo0qnEper35eF8KjS9hY5fAtcV/w6D6TFaOiU6vCOS84U8asZQMtkUlh65zCOyE497COoEx8i8M2tRsRxeYdvUp0upq000xMzQ/tNPs+ab+ZBITMKL+/W4cP+G8sraQ2e28+N/uw+Ir++3cS4VceWToU3knB8dfNTMhOVCgIkhC7IwjpFDZWAOxWeGnBozFmRZ3otGDczoaUrNwQQkSDckS5rfDI91fBOxB0umdFx2MhDo0dWQ6NKc7e3gXMazTYXYqf44L3JUyptUd0fuO4UGmVxkmHkCmFTzYOGT7eCu51hIC2B7SjvHex0sRYQjQR1iGwRXBpTHsREmllSqlko6GRa1BhhSw6ZmKbssQfIgKq+MLvN/TEUXygaHPHt4FzKT4UA3gmfP+MMhseLilLYSBLn3IOq5aQbuPO4ceA4vcCckAJF5Sl0f4EC3QDir/ncZwKyrhsKY2POfZMFCFk66niZxrAdsSEGmUzx13EpmAi7ZPPfYgZNcbMUHvFoTIVQkiK+1jPCtNJiPAvM1ln8rd5LhS0OoTQbw+Uyoi/vYhzOeXj6W2Jn95yqrxHyTPpmB5D1/iUXYk8gvLGRQCfIgiZLYTnaS0b13KBb8QhZIQ5BfcPA3EmxILGhpD/En8Augu7IEgrnqYAAAAASUVORK5CYII="
+                            alt="accuracy"></h3>
+                    <p>15/8</p>
+                </div>
+                <div class="qw2">
+                    <h3>المذاكره اليوم<img
+                            src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAYAAAAeP4ixAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAxUlEQVR4nO2SQQqDQAxF3/G6q73/zjq9RkpBRUxKLShmxv/gL0aHJI8MbOcGPAEb04/f9uLo+jP9osmyWS31Z6bi387Z69cn8gBewXrXWTfaOxO/7n1m7QjYIpFJxIASiViFIiYR8sVx9kAS0UbIFZEeqzSOsweSiDZCrjguJxJx5D+TCBIJkQgHi2SL43IizTytCIkgESRiSeO4nEgzTytCIkgEiVjSOM4eSCLaCLniaEakJBjK/swQiXSVyRTgHokIEvAGT95ql64X/AoAAAAASUVORK5CYII="
+                            alt="calendar--v1"></h3>
+                    <p>3 مواد</p>
+                </div>
+                <div class="qw2">
+                    <h3>ساعات الدراسه<img
+                            src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAYAAAAeP4ixAAAACXBIWXMAAAsTAAALEwEAmpwYAAAC+klEQVR4nO2azUsVURiHn6K8Zfu7N3MlFqJtQsH+BKE25t9Suaukj02hq4KKPuhSUbnJFtWyrIVmXwpBGzM1sg/UC5448QrDdcZ558yZO3PBH/xArnfe8z7M+XjPORe21VjaBRwHrgIfgSXgLzAL3AEGgb0e2rExBoAbwAzwW/weuC457HYN3g98AkyMLWQa7QAqinY+S05q7QTOAOuK4OPAHtKrGXimaM/6rOQYq0vKgM+BffiT7V5PlW1fjAt2TBloPGRslIA+YAi4D0zLmFoDVuXvd/K/Ifmufcb1zfRHQTQBXx0gOoFR4IcygaAt3IjESArzJWoCGEgIcQgYU46lONsYj4GOhDB2Ntuk20oIO7gvAFUPALWuAsPS5TQwN8NAZhQQB4C3GQDU+g3QqoD5EAayEgNxGJivA4QRfwO6Y2B+aUGCEMuOCR0BehyfXQa6toD5EwYyu0V3SvMmNpTmzeyPgLGr/SbdjRjYacdEWhADTERMALfCQAZrIKzOe+jrPkAMcE7iNEuO9rMTYSD2C/dq1olqgUDWAuuMzfGatvIe89C4TxADPCKhOj2t2L5B1qWnqDXqqWHfIAa4rIUoORaA9QJZlAI3Vkc9NpoFiAF6NSBDDQBySgPyoAFAKhqQ6QYAmdKALDYAyHcNyKpDdauRT5CVLEBsiR6n3jxAFj03moXn8xjsWXgqj+k3C1fyWBCz8EkNSF8BEjUeJpj/ReNSAZI1EV5IcsUwUoCETdoy3vfGyqfXk26srJ4UIHFT44c4qF02/KYgrgIHcdRwAQCM2N6iOaskh2N5Q7wKuRRKrFY5tswLYg5owZO6Uxxip/FPOcT2qq46v5k5nxBluRJrC3SziTqNiRZps01yKKeBmJTA9tB4QyU5UM5ial6T2Sk4sDcOrCddYIIQUQE65CzW12WoXezaHXOJ1OsED9qS4YrjznJBaqe4sqMcgLHdTq2X8kAS+ibZm5+Wjc+kJLoqXpDPKnLA1pPwhzJlyelFEpBtkZP+AbnjGOU3scznAAAAAElFTkSuQmCC"
+                            alt="alarm-clock--v1"></h3>
+                    <p>12.5</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- قسم المواد الدراسية الرئيسية -->
+    <div class="card5">
+        <h2 class="qwww2">المواد الدراسية</h2>
+        <div class="bb1">
+
+            <!-- كارت الأحياء -->
+            <div class="bb2">
+                <h3>
+                    <img class="i1"
+                        src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAYAAAAeP4ixAAAACXBIWXMAAAsTAAALEwEAmpwYAAAElUlEQVR4nO2ZCYiVVRTHf5Omk8yYFo0tkyHaQotNZUWlZQXBZEMLFWJB2BQFFpm5lJItjFG0kJWlUkHbRLRINJRQOJVaTDtBi6SFZWWmheOSS74XB/4XDsPUTDPnvhnBP3xw7ve+9z/33OUs98Ie7L54D/i4HTmnvg9z6NsGFIF+Tu5PHvQV/w4n74wiXyfCA4C1kqtk2LdqRz9/AhWSN0UZslKEw4EVkg+XId9kMuRnDZzJv0cZ8pkIa4CPJJ9EHtSI/3PgGMlfR5G/K8KzgTclX0AeXCT+RcA5kpdEkT8rwknAvZJn67c6YHuGpfUgUC/5mShDZolwIXCp5NedIcmTRT4TgIckT48yZJwIW4BhktcQjzLxFqWnWfL5UQr2BwrAVmAfp+xkYnGieFcqTpm+XcDgSCUtUnKJ2yeP6bfoeHIfcJ5k85ihmCLil4CjJa8HyjPEkxrgyTZOJQyHapq3AAOBD6RoZhD/TPEtBvYFWrWcjyADlkjZHcAYKbL04ZBu8h4sHuM+E5gq+R0yYYwUtCp9eFHtJmAvfXObZq4rS+o1YJBSEmvXkhFNUrIAqHZKbYMabu2iIeuUiM5T27KJrDjORfLLgbFKua09+X9y3aLlaf+vVbwoiP94SoDJ6vhG4CjgajcL9yiwdYQ5+v5vYLw8VaveWSZREpQpqUvp9pFKKdLMLFIQ7SjGmBETgcNckH2hkwMRhgEuK/4FGKkgloqwNWr/W4yxvXUucIIGoyi+XJXnf6ISWKZObNYSqVadnTrcqGXT6N61aBbqnNttlsfqMZRrOaROPqGAeYPrZHq2aINXyjsV9P45zVyPw9b0NOfNfgBuAlY5I5pUKo92e8a+n1HqPdHZ7DXV9+lZIbdqm/8pNwtf6fteh73lNv9yrnmqNm+9Esw0Cw0qB3odhgOfuFmwNT9EQW25e9+suJPwqpbcQfQC1Gn0raOrtYwqVabu1Hs7C7tSe2GAy8u+0O+/Amf1pBHXKailzTxY2etPerdL3im51f4y6jtVl/sBb+jbbcDFPWFEvdu4d+l4c5abhU/bKYX7uDpmh1y0zdLdLtJfVkojxrkOz5ARKZaYcfdr87cHixcPuEF4REttkjsXOLUURlhE/kOdaFDHXnF1ihmJEsm07Dp65mtmZruUx5ZdVrwlZW9rJBvdofNp7ruJbtY68zTImJfVfjq3h0oxwmbmZpd6jOoi5ymKPQXxVynmFJQFZEE6wL5Rp/Fb1bbR7w6sBCgocx4kb5g8YThOd+u3XPW1tZ8PPgN+WPxrZZydyIdivhTNUe1R0OYeEnwGvB04ELhTbTsMDEOZom9RI/S4ZIvekZgn3ts1WKF3IzjS1QpqqQr0eVPk2e/3av+o9ogoBde6e4ozXBqe835khPSZfEWUIY+KcIo7BZyb+X7kemUNaV+GYLEIa10AvIo8uMaVzBe6U5kQfCnCkbrIL7aJ4pEY7TKHYyVbuh+C30RY5c6fqjPfs68ChrbZ/N1GOg2pcEVUReZ79g1KHEPv2VPy18fJlrrnQF8XGPtJNmcSgqXA++3IubC0xPr2gEj8A2lEuMG4CgIxAAAAAElFTkSuQmCC"
+                        alt="dna-helix">
+                </h3>
+                <h3 class="i2">الاحياء</h3>
+                <button class="oo1" onclick="showSubject('bio-section')">عرض</button>
+            </div>
+
+            <!-- كارت الكيمياء -->
+            <div class="bb3">
+                <h3>
+                    <img class="i1"
+                        src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAYAAAAeP4ixAAAACXBIWXMAAAsTAAALEwEAmpwYAAACoUlEQVR4nO2Yy2oUQRSGPxdesjDeNl5mQASNKxVFBM0TKIIgBsSl+AC6MC5ciARRIoLiOwgyZCOJG914QTeCiIa4MRAviCg4oxGTqCUHjtA03dNV01V9UX/4F1Pdfep81ec0NQXFqAm0gI56DBigZmoCnwATs4w1qJFamvi4Ji6e0LGb1EgdTboRe0sy1qZG+tgFRK7VRjc06QkFEN/WMblWGT1MaGRXP6ACMp5cuv6DUDGQ+x4g7pUN8VfKOJZIZUrqnwFpZux4awHStNjx1gKkZbHjrQVIx2LHW3uQzwn3V0aLYomNddnxStlVFmRIk5rW3wNdmn2z3jOtY/upiJYBrzSpk5HxhjZ2W92KQIhO6TMvgSVUQOc0oUlgqeMCTOqzZylZO4B54Cewr4fn9wA/gAVgFyVpMfBEV3Q0R5zLGuNpWSV2PlLjfTni9GkMiSUxC9XOSEkNeog3qLHmNXYhkoZ+pit4yWPcK5GPhnwIguuCx7+3aR4pqqRCgywAu0OW1PMCIEzoEhspEMKE+optAb6XADIHbPW5s71rMeFpYL16WMd8wNzxBXLMYjJJPK5hj2/maF6IfuCdxUTrEp5d6xHkPbAyD8io5URSTnFt8NwvF3uFkES+WU6SVFpnUu6dAQ4Dy9WHgCmLOWZTFixTVx1Wa05hsppdIFYnzLVKr5kMyzbGSSsiBwg+LW8iTUcsnm9r31rrRAAIo6WUJknQJsZxF5DxEkCkCmxi3HIBeRsIRBo76yTGZPiNC8hsIJApbey41gCvLWNIbtb6c7oRwjPa2P3qIQcIA7xwAbkeECSvr7mAbAK+ViBpE/MXYCOOOljS1t2kWHI5QI/aDjyuAMQjYFuvEFHJKaIcpAnUB+BXwKQltswhycuce20y/A2LzoSsWZyqVQAAAABJRU5ErkJggg=="
+                        alt="test-tube">
+                </h3>
+                <h3 class="i2">الكيمياء</h3>
+                <button class="oo1" onclick="showSubject('chem-section')">عرض</button>
+            </div>
+
+            <!-- كارت الفيزياء -->
+            <div class="bb4">
+                <h3>
+                    <img class="i1"
+                        src="data:image/png;base64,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"
+                        alt="physics">
+                </h3>
+                <h3 class="i2">الفيزياء</h3>
+                <button class="oo1" onclick="showSubject('physics-section')">عرض</button>
+            </div>
+
+            <!-- كارت الرياضيات -->
+            <div class="bb5">
+                <h3>
+                    <img class="i1"
+                        src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAYAAAAeP4ixAAAACXBIWXMAAAsTAAALEwEAmpwYAAABD0lEQVR4nO3aWwqCQBiG4Xc5deEGOtxn2zJbaCaBLeKPAQWRDmbO5AzfB96M4j+PcxBESCxHoALMw9HFx70rIO9DfCF8Qwy4EKCIBa6BIAjC3yEbYJcCpIsgCIIgG8bn1QYwZ43tVIjr3NjsJ0LmrEHyU8sEQRALBdm9WXRRQczzCJogCIIgeIIoS4ulMrVMEAQxQRCEJCBXoATuT865tgKoY4AU7TUZ0PTam7bN5fQDJMhXFGufejbA9BHZi9EaC3Gdm+uTE5+GbtjxISyKNWJPMC5r4PZFkcVCVjFCmhSm1t3zYg+2axWet99gu1YNnN+8EMtYXog2UxFBEIR4IVUqP9XkbUNskAtw6EOizwMgOJ+jMDJKhAAAAABJRU5ErkJggg=="
+                        alt="math">
+                </h3>
+                <h3 class="i2">الرياضيات</h3>
+                <button class="oo1" onclick="showSubject('math-section')">عرض</button>
+            </div>
+
+            <!-- كارت الاسلامية -->
+            <div class="bb6">
+                <h3>
+                    <img class="i1
+" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAYAAAAeP4ixAAAACXBIWXMAAAsTAAALEwEAmpwYAAABh0lEQVR4nO2YS07DMBCGP9QFEo8dnIIbVCBE0hvxKKzaJeI2vUElLtJyA7pgAYtBlhwpipw0bsAeR/6l2aT9nfky42QSyEpHV8AK2AGiLLwgPhUkLENBVgqSlb8A2Y0FRMYMEkuSQeg2h24f0QKyAOapgyxqvrl2kClw7Ti+dKy79PAHBzFJ3AwAafMHA2m7km0wLoiuygQDabuSLph9EK71grdWW/wA98CFjQd7rK9fDYi5SzX1nArIBrgDToCJY92J/a0AtppBCo9zzDSCbCzEkcc5zH/LjspEATHtdKhKTSCnA0DONIEUA0BmmkC2NiHfPWI8H5pAxIbp96TvWlKrTNnjOdJVCdEAUg/zFG/qxcOvBsTMVY/ApY0nrbPWtMcY7zP9qh7jfd5Hoo/x+VWXbn9wkK54rfn67BPRClJVxhdCNIIcGv8OElqSQQjXPkPbbq9iJyoZpKHYiUoGaagymDH8mIQlNs7RJfGtyNoa3gZ+6okOcgt8j2GPVDDvwFfqIFlE0C9OMxLizGs+5gAAAABJRU5ErkJggg=="
+                        alt="koran--v1">
+                </h3>
+                <h3 class="i2">الاسلامية</h3>
+                <button class="oo1" onclick="showSubject('islamic-section')">عرض</button>
+            </div>
+
+            <!-- كارت العربي -->
+            <div class="bb7">
+                <h3>
+                    <img class="i1"
+                        src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAYAAAAeP4ixAAAACXBIWXMAAAsTAAALEwEAmpwYAAAA8UlEQVR4nO3aMWoCURSF4b8ICCFVsBDcQbICt5DWfUznItyUtemSLkVKd6CVzRHhFcPtMgm57w7ng1sK54cBixmwehbAAByBC6Dkm2QNfHQwXr8JWXQYoSkhQwej9Rch73MJOc8lRJ3ej2UPlkOC7MFySJA9WA4JsgfLIUH2YDkkyB4shwTZg+WQIHuwHBJkD5ZDguzBckiQPVgOCbIHyyFB9mA5JMgeLIcE2YPlkGD84/tLnzdgSUFqdwAeKEztXiju2kLub3dL+24hG4rbt5BP4JHCnoFTi/kCtsCKol5Hj1gvN9kTsGv/JWU/qjH+2Q0wMsm2YlkwMAAAAABJRU5ErkJggg=="
+                        alt="read">
+                </h3>
+                <h3 class="i2">العربي</h3>
+                <button class="oo1" onclick="showSubject('arabic-section')">عرض</button>
+            </div>
+
+            <!-- كارت الانجليزي -->
+            <div class="bb8">
+                <h3>
+                    <img class="i1"
+                        src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAYAAAAeP4ixAAAACXBIWXMAAAsTAAALEwEAmpwYAAAC0UlEQVR4nO2ZO2hVQRCGP/FFfAZjDKhgfKCgWIgvtFKLS5CohYVdLEQRrVJaBJEQIeITX1iIYiNaCGIhCkYMIiJaiKKQiLER8UUM+IrmemVhLxwO5+zsxh0QPT9Mkzvzz/43O7uzc6FAgQIF/jdMALYBl4E+4BvwCXgKnABW85djLLDXLroi2BWgIYNjGdCfE/MRmKMtYiHw3ENA0nqAWSmeTiFmuaaIFcD7QBFVewSMSXB1O3y/pnyjYh4wMEwRVeuwXKOBLw6/bs2aeOhIXAYOA/OBiUA78CvD7ycwF1gqCO7UErJHSLw7I+Zgju9Z6+/i26QhYjzwzpH0Tk6c2T7PMvx/2BiXkGkaQlqFpE2O2NIw6qgXJdx3JO33OF3uBgo5ryGiDhgSLjsJGwKF7NQQskVI2ubBMQJ4ESBksYaQQ0LSzZ48bZ4iBoCRGkKuCYlXefLMFLZo1W6iBKmnagzguu0hZJ+WkLdC4toArl0eQkpaQlz9kLGaAK4GYXuVgclaQqR9HVqYjx1cT1DEZ0GIaUN8UWNfkHlcxxV1RK2RUqSjfFjoEZLPCODa7+AxLf9UFHFDEGLeH7645+AxtaOKU4KQNZ4844BBB89RZR3siNTgSY2jupAFwgKOePJcFHhMB5HV55WtmRfqH+OVMBmRMMnjYjW2KBWX7JgvxRDSLpw26XlVGh0eIoydScSMAr4nPjsZQ0ijfWfnLeCAI3a2cAkmbQhYZ+O2pj6LsrUMTjsWYL65JRkxtcIIKcsG7cCinPr7xlhC6oE3jgV8AFpsPZijdr3QVxl7EPCfqiMiSnbAVolg52w37LpbKtZuoYAWz5eey64mms0LHv7NKKFJGNi5Trhj9kSqYrowFL+OMurtAeCzNSq26NfmcDXnnIq9WhPHLEwBttvt0mcXZC6/10CX7XhXevCYX7a67M8JL22PF7XACxQoUKBAgX8evwEmaZ6LgS2mJQAAAABJRU5ErkJggg=="
+                        alt="alpha">
+                </h3>
+                <h3 class="i2">الانجليزي</h3>
+                <button class="oo1" onclick="showSubject('english-section')">عرض</button>
+            </div>
+
+            <!-- كارت الحاسوب -->
+            <div class="bb9">
+                <h3>
+                    <img class="i1"
+                        src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAYAAAAeP4ixAAAACXBIWXMAAAsTAAALEwEAmpwYAAACI0lEQVR4nO3ZO4gTURTG8V8Q1lehFmupaCHCggpqZyEIIvho1EIWLLezsBKx0AULtbNYfBZip62NIInNis2CKFjarEmxYKHCCsrqlYErDEM0azKZyYT54BACIXP+99wz88251KpVa5hqoY0HOI1NKqqQiRUs4Br2o6GiICETS3iK89iswiChKtUKA8RIVSvkFKVXKwwploqu1rBAQtHVKgIkdKnWY5zNs1qh5PiB++MAEvBrXEBCDZJS2QChBsmobIBQg2RUNkCoQTIaG5DWuIAkmsIlzEe7UFmQtLZjBs/wvcogaW2JVjux3J+rDJLWGhzCbXysMkhajVQCb6sCsheX8Qqf8BwXMgnswNVRA9mAE7iDxVUkcAuHsTt+X8R0HDx8LQtkD770uaLL8bONyfh/a3EsLkq7KiDp+InXuIJ9qb46iOt41++r7tZY7kfoxPLP4SgmumytU3Eg0MmpkZtdctqJi9FZJCcBXbUOR3ATb3o8rZMKPMG5LqOZZBUPxHnUwgBP/eZqV/wP4UwfTZYdpM1Hu7KryzUm4+Sw1zVW+h3IvcxpC2QjqebsX5JZj+O4G7dqsg0f4swgh0VFONh/9VWumirQwS5HUzn0AfW2Ah1sr77KTRtxsiAHm8R73IgGc2hnJBNxj8+t0n4MGi0FqBHvRrPx7jQMkKYSlEdffcOL2C8jcVj6P331Affi7xNHMbLK9lUnerbp6OFq1TLi+g2PJzTmR3zwhgAAAABJRU5ErkJggg=="
+                        alt="my-computer--v2">
+                </h3>
+                <h3 class="i2">الحاسوب</h3>
+                <button class="oo1" onclick="showSubject('computer-section')">عرض</button>
+            </div>
+
+        </div> <!-- إغلاق حاوية الكروت bb1 -->
+    </div> <!-- إغلاق الحاوية card5 -->
+
+    <!-- واجهة شريط التقدم العائمة (المنبثقة الشفافة) -->
+    <div class="progress-box-wrapper">
+        <div class="hhq1">
+            <p class="f12" id="percent-label">0%</p>
+            <div class="wwee2">
+                <div class="qqq1" id="progress-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- أقسام المادة السفلية (ملزمة وكتاب) المربوطة بالروابط الكاملة الأصلية مالتك -->
+
+    <div id="bio-section" class="subject-content">
+        <h1 style="text-align: center; margin-bottom: 20px;">مادة: الاحياء</h1>
+        <div class="jjjjjjj1">
+            <div class="n1">
+                <h2>ملزمة الأحياء</h2>
+                <button class="download-btn"
+                    onclick="startProgress('https://drive.google.com/file/d/10T1_VTyriSe9vrcDCIKlwSFu78rp2_kb/view')">اضغط</button>
+            </div>
+            <div class="n1">
+                <h2>كتاب الأحياء</h2>
+                <button class="download-btn"
+                    onclick="startProgress('https://drive.google.com/file/d/1KN59ojfIimlLLphMeiQbcDtJU6jhtzjC/view')">اضغط</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="chem-section" class="subject-content">
+        <h1 style="text-align: center; margin-bottom: 20px;">مادة: كيمياء</h1>
+        <div class="jjjjjjj1">
+            <div class="n1">
+                <h2>ملزمة الكيمياء</h2>
+                <button class="download-btn"
+                    onclick="startProgress('https://drive.google.com/file/d/1edW6yATnpvAEivvfekHCaEpTxwMBq0V9/view')">اضغط</button>
+            </div>
+            <div class="n1">
+                <h2>كتاب الكيمياء</h2>
+                <button class="download-btn"
+                    onclick="startProgress('https://drive.google.com/file/d/18Yfy2blPQFSPh04CLK9Olzmqn_jPV0G-/view')">اضغط</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- أقسام مادة الفيزياء -->
+    <div id="physics-section" class="subject-content">
+        <h1 style="text-align: center; margin-bottom: 20px;">مادة: فيزياء</h1>
+        <div class="jjjjjjj1">
+            <div class="n1">
+                <h2>ملزمة الفيزياء</h2>
+                <button class="download-btn"
+                    onclick="startProgress('https://drive.google.com/file/d/1edW6yATnpvAEivvfekHCaEpTxwMBq0V9/view')">اضغط</button>
+            </div>
+            <div class="n1">
+                <h2>كتاب الفيزياء</h2>
+                <button class="download-btn"
+                    onclick="startProgress('https://drive.google.com/file/d/1xjUntupzglhjG0hxUgPrxwh5GV4oSEpQ/view')">اضغط</button>
+            </div>
+        </div>
+    </div>
+    <!-- أقسام مادة الرياضيات -->
+    <div id="math-section" class="subject-content">
+        <h1 style="text-align: center; margin-bottom: 20px;">مادة: الرياضيات</h1>
+        <div class="jjjjjjj1">
+            <div class="n1">
+                <h2>ملزمة الرياضيات</h2>
+                <button class="download-btn"
+                    onclick="startProgress('https://drive.google.com/file/d/1Ga91EypboysJ42PXYqFYqcyhD2jl7Uel/view')">اضغط</button>
+            </div>
+            <div class="n1">
+                <h2>كتاب الرياضيات</h2>
+                <button class="download-btn"
+                    onclick="startProgress('https://drive.google.com/file/d/1kuHHdsrd3A9fX_gWFTsRZJNJ8ymrbqYi/view')">اضغط</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- أقسام مادة الإسلامية -->
+    <div id="islamic-section" class="subject-content">
+        <h1 style="text-align: center; margin-bottom: 20px;">مادة: الاسلامية</h1>
+        <div class="jjjjjjj1">
+            <div class="n1">
+                <h2>ملزمة الاسلامية</h2>
+                <button class="download-btn"
+                    onclick="startProgress('https://drive.google.com/file/d/1XV_lnikHUTVWiG4bTTh0kqcuukgzGFOs/viewhttps://google.com')">اضغط</button>
+            </div>
+            <div class="n1">
+                <h2>كتاب الاسلامية</h2>
+                <button class="download-btn"
+                    onclick="startProgress('https://drive.google.com/file/d/18fZ8LAG4W-TTwdNUfhLsrC3zIrIGX52X/view')">اضغط</button>
+            </div>
+        </div>
+    </div>
+    <!-- أقسام مادة العربي -->
+    <div id="arabic-section" class="subject-content">
+        <h1 style="text-align: center; margin-bottom: 20px;">مادة: العربي</h1>
+        <div class="jjjjjjj1">
+            <div class="n1">
+                <h2>العربي الجزء الأول</h2>
+                <button class="download-btn"
+                    onclick="startProgress('https://drive.google.com/file/d/19twG7FAWZ3wfKx7t7J44zWDp6YFNs05m/view')">اضغط</button>
+            </div>
+            <div class="n1">
+                <h2>العربي الجزء الثاني</h2>
+                <button class="download-btn"
+                    onclick="startProgress('https://drive.google.com/file/d/1Kxovrsn56-3OuaKVxU6Kk61Ad35Z4isK/view')">اضغط</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- أقسام مادة انكليزي -->
+    <div id="english-section" class="subject-content">
+        <h1 style="text-align: center; margin-bottom: 20px;">مادة: انكليزي</h1>
+        <div class="jjjjjjj1">
+            <div class="n1">
+                <h2>ملزمة الانكليزي</h2>
+                <button class="download-btn"
+                    onclick="startProgress('https://drive.google.com/file/d/1eDoEQ4rziLxM8ZHcibNdsEbGQ-VOTQtw/view')">اضغط</button>
+            </div>
+            <div class="n1">
+                <h2>كتاب الانكليزي</h2>
+                <button class="download-btn"
+                    onclick="startProgress('https://up.mlazemna.com/bkken1/?_gl=1*1wj5xmv*_ga*OTUxMzg4NzU5LjE3NjgwNjgwMDI.*_ga_EJ238TBB4X*czE3ODQwMzg3MzIkbzQkZzEkdDE3ODQwMzg5NzMkajE3JGwwJGgw')">اضغط</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- أقسام مادة الحاسوب -->
+    <div id="computer-section" class="subject-content">
+        <h1 style="text-align: center; margin-bottom: 20px;">مادة: الحاسوب</h1>
+        <div class="jjjjjjj1">
+            <div class="n1">
+                <h2>ملخص الحاسوب</h2>
+                <button class="download-btn"
+                    onclick="startProgress('https://www.scribd.com/document/826614761/%D9%85%D9%84%D8%AE%D8%B5-%D8%AD%D8%A7%D8%B3%D9%88%D8%A8-%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3')">اضغط</button>
+            </div>
+            <div class="n1">
+                <h2>كتاب الحاسوب</h2>
+                <button class="download-btn"
+                    onclick="startProgress('https://drive.google.com/file/d/1BPiGxlL-Ogp8WfEbcpkBPxIF9nTl_Kw8/view')">اضغط</button>
+            </div>
+        </div>
+    </div>
+    <div>
+        <style>
+            .kkk1 {
+                background: linear-gradient(134deg, rgb(201, 148, 33), rgb(255, 166, 0));
+                width: 100%;
+                box-shadow: 1px 3px 4px #000000;
+                display: flex;
+                gap: 37px;
+                height: 30px;
+                padding: 3px;
+                border: 1px solid #1248db;
+
+            }
+
+            .q7 {
+                color: #ffffff;
+                border-radius: 3px;
+                transition: all 0.2s ease;
+                cursor: pointer;
+                font-weight: bold;
+
+            }
+
+            .q7:hover {
+                transform: scale(1.1);
+                box-shadow: 1px 3px 4px #ff0000;
+
+            }
+
+            a {
+                text-decoration: none;
+            }
+        </style>
+    </div>
+    <div class="qqq22">
+        <div class="kkk1">
+
+            <a href="m.html" class="q7">المواد</a>
+            <a href="d.html" class="q7">جدول </a>
+            <a href="" class="q7">نصائح</a>
+            <a href="" class="q7">اسئله المراجعة</a>
+
+        </div>
+    </div>
+
+    <script>
+        // دالة عرض قسم المادة المحدد وإخفاء الأقسام الأخرى مع انتقال سلس
+        function showSubject(sectionId) {
+            const sections = document.querySelectorAll('.subject-content');
+            sections.forEach(sec => {
+                sec.style.display = 'none';
+            });
+
+            const target = document.getElementById(sectionId);
+            if (target) {
+                target.style.display = 'block';
+                target.scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+
+        // دالة العداد المنبثق ذو السرعات الثلاثة الذكية التي طلبتها بدقة
+        let progressInterval;
+        function startProgress(destinationUrl) {
+            const wrapper = document.querySelector('.progress-box-wrapper');
+            const bar = document.getElementById('progress-bar');
+            const label = document.getElementById('percent-label');
+
+            // إظهار واجهة شريط التقدم كشاشة كاملة أمام عينه فوراً مع التعتيم الشفاف خلفها
+            if (wrapper) {
+                wrapper.style.display = 'flex';
+            }
+
+            clearInterval(progressInterval);
+            let currentPercent = 0;
+            bar.style.width = '0%';
+            label.innerText = '0%';
+
+            function advance() {
+                if (currentPercent >= 100) {
+                    clearInterval(progressInterval);
+
+                    // إخفاء الشاشة المنبثقة الشفافة فور الانتهاء تماماً
+                    if (wrapper) {
+                        wrapper.style.display = 'none';
+                    }
+
+                    // فتح الرابط المرفق الخاص بك في نافذة جديدة
+                    window.open(destinationUrl, '_blank');
+                    return;
+                }
+
+                currentPercent++;
+                bar.style.width = currentPercent + '%';
+                label.innerText = currentPercent + '%';
+
+                clearInterval(progressInterval);
+                let nextDelay = 50;
+
+                // تطبيق سرعاتك الثلاث بالتتابع الدقيق:
+                if (currentPercent > 0 && currentPercent <= 30) {
+                    nextDelay = 10;  // من 10 لـ 30: أسرع شيء خاطف (حماس البداية)
+                } else if (currentPercent > 30 && currentPercent <= 70) {
+                    nextDelay = 100; // من 30 لـ 50: تدرج متباطئ (شويه شويه تمشي)
+                } else if (currentPercent > 70 && currentPercent <= 100) {
+                    nextDelay = 40;  // من 50 لـ 100: تمشي مريحة ومنتظمة للعين
+                }
+
+                progressInterval = setInterval(advance, nextDelay);
+            }
+
+            progressInterval = setInterval(advance, 10);
+        }
+    </script>
+</body>
+
+</html>

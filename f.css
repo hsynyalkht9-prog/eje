@@ -1,0 +1,309 @@
+  body {
+      background: rgba(255, 255, 255, 0.993);
+      height: 800vh;
+  }
+
+  .card1 {
+      background: rgb(255, 255, 255);
+      height: 350px;
+      padding: 10px;
+      border-radius: 3px;
+      border: 1px solid rgb(35, 110, 94);
+      box-shadow: 1px 3px 5px rgb(0, 0, 0);
+      color: rgb(0, 0, 0);
+  }
+
+  .card2 {
+      background: rgb(255, 255, 255);
+      width: 60px;
+      padding: 2px;
+      border-radius: 3px;
+      text-align: center;
+  }
+
+  .card3 {
+      color: rgb(0, 0, 0);
+      font-weight: bold;
+  }
+
+  .card4 {
+
+      position: absolute;
+      top: 20px;
+      /* يتحكم بالمسافة من الأعلى */
+      right: 20px;
+      /* يثبته تماماً على اليمين */
+      color: rgb(0, 0, 0);
+      font-weight: bold;
+      font-size: 50px;
+  }
+
+  .qw1 {
+      background: rgb(255, 255, 255);
+      height: 150px;
+      padding: 10px;
+      border-radius: 3px;
+      border: 1px solid rgb(25, 22, 51);
+      box-shadow: 1px 3px 5px rgb(0, 0, 0);
+      margin-top: 70px;
+
+  }
+
+  .qw2 {
+      width: 190px;
+      background: rgb(25, 28, 221);
+      padding: 5px;
+      height: 73px;
+      text-align: center;
+      margin-top: 30px;
+      border-radius: 10px;
+      color: rgb(0, 0, 0);
+      box-shadow: 1px 3px 4px #000000;
+
+  }
+
+  .qw3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+      gap: 50px;
+      justify-content: center;
+      flex-direction: row;
+      /* ترتيب العناصر أفقيًا كصف */
+      flex-wrap: wrap;
+
+  }
+
+  .bb2 {
+      width: 280px;
+      background: rgba(50, 209, 183, 0.26);
+      padding: 5px;
+      height: 320px;
+      text-align: center;
+      margin-top: 30px;
+      border-radius: 10px;
+      color: rgb(0, 0, 0);
+      box-shadow: 1px 3px 4px #309194;
+
+
+
+  }
+
+  .bb3 {
+      width: 280px;
+      background: rgba(39, 182, 122, 0.26);
+      padding: 5px;
+      height: 320px;
+      text-align: center;
+      margin-top: 30px;
+      border-radius: 10px;
+      color: rgb(0, 0, 0);
+      box-shadow: 1px 3px 4px #309194;
+
+
+
+  }
+
+  .bb4 {
+      width: 280px;
+      background: rgba(14, 26, 201, 0.26);
+      padding: 5px;
+      height: 320px;
+      text-align: center;
+      margin-top: 30px;
+      border-radius: 10px;
+      color: rgb(0, 0, 0);
+      box-shadow: 1px 3px 4px #309194;
+
+
+  }
+
+  .bb5 {
+      width: 280px;
+      background: rgba(152, 22, 192, 0.26);
+      padding: 5px;
+      height: 320px;
+      text-align: center;
+      margin-top: 30px;
+      border-radius: 10px;
+      color: rgb(0, 0, 0);
+      box-shadow: 1px 3px 4px #309194;
+
+
+  }
+
+  .bb6 {
+      width: 280px;
+      background: rgba(255, 125, 3, 0.26);
+      padding: 5px;
+      height: 320px;
+      text-align: center;
+      margin-top: 30px;
+      border-radius: 10px;
+      color: rgb(0, 0, 0);
+      box-shadow: 1px 3px 4px #309194;
+
+
+  }
+
+  .bb7 {
+      width: 280px;
+      background: rgba(1, 45, 240, 0.26);
+      padding: 5px;
+      height: 320px;
+      text-align: center;
+      margin-top: 30px;
+      border-radius: 10px;
+      color: rgb(0, 0, 0);
+      box-shadow: 1px 3px 4px #309194;
+
+
+  }
+
+  .bb8 {
+      width: 280px;
+      background: rgba(216, 101, 8, 0.26);
+      padding: 5px;
+      height: 320px;
+      text-align: center;
+      margin-top: 30px;
+      border-radius: 10px;
+      color: rgb(0, 0, 0);
+      box-shadow: 1px 3px 4px #309194;
+
+
+  }
+
+  .bb9 {
+      width: 280px;
+      background: rgba(50, 209, 183, 0.26);
+      padding: 5px;
+      height: 320px;
+      text-align: center;
+      margin-top: 30px;
+      border-radius: 10px;
+      color: rgb(0, 0, 0);
+      box-shadow: 1px 3px 4px #309194;
+
+
+  }
+
+
+  .bb1 {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+      gap: 50px;
+      justify-content: center;
+      flex-direction: row;
+      /* ترتيب العناصر أفقيًا كصف */
+      flex-wrap: wrap;
+
+  }
+
+  .i1 {
+      width: 100px;
+      color: rgb(56, 255, 229);
+  }
+
+  .i2 {
+      font-size: 40px;
+  }
+
+  .qw {
+      width: 190px;
+      background: rgb(255, 255, 255);
+      padding: 5px;
+      height: 73px;
+      text-align: center;
+      margin-top: 30px;
+      border-radius: 10px;
+      color: blanchedalmond;
+      box-shadow: 1px 3px 4px #000000;
+
+  }
+
+  .oo1 {
+      border: none;
+      font-size: 30px;
+      background: #309194;
+      width: 60%;
+      height: 50px;
+      border-radius: 10px;
+  }
+
+  .card5 {
+
+      height: 350px;
+      width: 98%;
+      border-radius: 10px;
+      padding: 10PX;
+
+  }
+
+  .qwww2 {
+      text-align: right;
+      color: aliceblue;
+  }
+
+  .hhq1 {
+      background: #ffffff;
+      width: 20%;
+      height: 120px;
+      border-radius: 10xp;
+      box-shadow: 1px 3px 5px #000000;
+  }
+
+  .wwee2 {
+      background: #32c5ffe5;
+      width: 99%;
+      height: 5px;
+      margin-top: 30px;
+      border-radius: 10px;
+  }
+
+  .f12 {
+      background: #309194;
+      border-radius: 3px;
+      width: 10%;
+      margin-top: 20px;
+      text-align: center;
+      margin: 10px auto;
+  }
+
+  .qqq1 {
+      background: #0213ffe5;
+      width: 80%;
+      height: 5px;
+      margin-top: 30px;
+      border-radius: 10px;
+  }
+
+  .jjjjjjj1 {
+      background: #ffffff;
+      width: 100%;
+      box-shadow: 1px 3px 6px #000000;
+      height: 190px;
+  }
+
+  .n1 {
+      width: 280px;
+      background: rgba(50, 209, 183, 0.26);
+      padding: 5px;
+      height: 130px;
+      text-align: center;
+      margin-top: 30px;
+      border-radius: 10px;
+      color: rgb(0, 0, 0);
+      box-shadow: 1px 3px 4px #309194;
+      margin: 10px;
+  }
+
+  .jjjjjjj1 {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+      gap: 188px;
+      justify-content: center;
+      flex-direction: row;
+      /* ترتيب العناصر أفقيًا كصف */
+      flex-wrap: wrap;
+
+  }
